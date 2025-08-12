@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: saga-temporal-trip-booking
+  main:
+    allow-circular-references: true
+server:
+  port: 9191
+
